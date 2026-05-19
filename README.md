@@ -50,7 +50,7 @@ Successfully deployed a functional NIDS pipeline from scratch. Port scan activit
 ---
 
 ## Report
-📄 Pigs Rules Report.pdf
+📄 [Pigs Rules Report.pdf](https://github.com/enablepedro/pigs-rules-snort-nids/blob/56228c482d5aedf1bb77aa46526ebf848afbeedf/Pigs%20Rules%20Report.pdf)
 
 ---
 
