@@ -50,7 +50,7 @@ Successfully deployed a functional NIDS pipeline from scratch. Port scan activit
 ---
 
 ## Report
-📄 [View Full Incident Response Report (PDF)](./Pigs_Rules_Report.pdf)
+📄 Pigs Rules Report.pdf
 
 ---
 
